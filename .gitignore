@@ -1,0 +1,19 @@
+# Environment secrets
+.env
+backend/.env
+
+# Python / Virtualenvs / Caches
+backend/.venv/
+**/__pycache__/
+*.pyc
+.pytest_cache/
+backend/*.db
+backend/uploads/
+
+# Node / Frontend build
+frontend/node_modules/
+frontend/dist/
+
+# OS / Editor
+.DS_Store
+Thumbs.db

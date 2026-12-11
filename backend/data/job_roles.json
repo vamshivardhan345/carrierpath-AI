@@ -1,0 +1,255 @@
+[
+  {
+    "slug": "software-developer",
+    "title": "Software Developer",
+    "description": "Designs, builds, tests, and maintains scalable software applications, backend services, and APIs using sound engineering practices and data structures.",
+    "recommended_branches": ["Computer Science", "CSE", "Information Technology", "IT", "Software Engineering", "ECE"],
+    "required_skills": [
+      { "name": "Data Structures", "weight": 5, "category": "technical_skill" },
+      { "name": "Algorithms", "weight": 5, "category": "technical_skill" },
+      { "name": "Object-Oriented Programming", "weight": 4, "category": "technical_skill" },
+      { "name": "Python", "weight": 4, "category": "programming_language" },
+      { "name": "Java", "weight": 4, "category": "programming_language" },
+      { "name": "SQL", "weight": 4, "category": "programming_language" },
+      { "name": "Git", "weight": 4, "category": "framework_tool" },
+      { "name": "REST APIs", "weight": 4, "category": "technical_skill" },
+      { "name": "System Design", "weight": 3, "category": "technical_skill" },
+      { "name": "Unit Testing", "weight": 3, "category": "technical_skill" }
+    ],
+    "preferred_skills": [
+      { "name": "Docker", "weight": 2, "category": "framework_tool" },
+      { "name": "Linux", "weight": 2, "category": "technical_skill" },
+      { "name": "CI/CD", "weight": 2, "category": "framework_tool" },
+      { "name": "TypeScript", "weight": 2, "category": "programming_language" },
+      { "name": "PostgreSQL", "weight": 2, "category": "framework_tool" }
+    ],
+    "tools_and_frameworks": ["Git", "Docker", "PostgreSQL", "Postman", "VS Code", "GitHub Actions"]
+  },
+  {
+    "slug": "machine-learning-engineer",
+    "title": "Machine Learning Engineer",
+    "description": "Develops, trains, evaluates, and deploys production machine learning models and end-to-end ML pipelines at scale.",
+    "recommended_branches": ["Computer Science", "CSE", "Artificial Intelligence", "AI & ML", "Data Science", "Mathematics"],
+    "required_skills": [
+      { "name": "Python", "weight": 5, "category": "programming_language" },
+      { "name": "Machine Learning", "weight": 5, "category": "technical_skill" },
+      { "name": "Deep Learning", "weight": 4, "category": "technical_skill" },
+      { "name": "Statistics", "weight": 4, "category": "technical_skill" },
+      { "name": "TensorFlow", "weight": 4, "category": "framework_tool" },
+      { "name": "PyTorch", "weight": 4, "category": "framework_tool" },
+      { "name": "Scikit-learn", "weight": 4, "category": "framework_tool" },
+      { "name": "SQL", "weight": 3, "category": "programming_language" },
+      { "name": "Model Deployment", "weight": 4, "category": "technical_skill" },
+      { "name": "Git", "weight": 3, "category": "framework_tool" }
+    ],
+    "preferred_skills": [
+      { "name": "Docker", "weight": 2, "category": "framework_tool" },
+      { "name": "MLOps", "weight": 2, "category": "technical_skill" },
+      { "name": "Feature Engineering", "weight": 2, "category": "technical_skill" },
+      { "name": "FastAPI", "weight": 2, "category": "framework_tool" },
+      { "name": "AWS", "weight": 2, "category": "framework_tool" }
+    ],
+    "tools_and_frameworks": ["PyTorch", "TensorFlow", "Scikit-learn", "Docker", "MLflow", "FastAPI", "NumPy", "Pandas"]
+  },
+  {
+    "slug": "data-scientist",
+    "title": "Data Scientist",
+    "description": "Extracts actionable insights from complex datasets using statistical modeling, predictive analytics, experimentation, and storytelling.",
+    "recommended_branches": ["Data Science", "Computer Science", "CSE", "Statistics", "Mathematics", "AI & ML"],
+    "required_skills": [
+      { "name": "Python", "weight": 5, "category": "programming_language" },
+      { "name": "Statistics", "weight": 5, "category": "technical_skill" },
+      { "name": "Machine Learning", "weight": 5, "category": "technical_skill" },
+      { "name": "SQL", "weight": 4, "category": "programming_language" },
+      { "name": "Pandas", "weight": 4, "category": "framework_tool" },
+      { "name": "NumPy", "weight": 4, "category": "framework_tool" },
+      { "name": "Data Visualization", "weight": 4, "category": "technical_skill" },
+      { "name": "Scikit-learn", "weight": 4, "category": "framework_tool" },
+      { "name": "Feature Engineering", "weight": 3, "category": "technical_skill" },
+      { "name": "Hypothesis Testing", "weight": 3, "category": "technical_skill" }
+    ],
+    "preferred_skills": [
+      { "name": "R", "weight": 2, "category": "programming_language" },
+      { "name": "Deep Learning", "weight": 2, "category": "technical_skill" },
+      { "name": "Apache Spark", "weight": 2, "category": "framework_tool" },
+      { "name": "Natural Language Processing", "weight": 2, "category": "technical_skill" },
+      { "name": "Jupyter", "weight": 1, "category": "framework_tool" }
+    ],
+    "tools_and_frameworks": ["Pandas", "NumPy", "Scikit-learn", "Matplotlib", "Seaborn", "Jupyter", "SQL"]
+  },
+  {
+    "slug": "data-analyst",
+    "title": "Data Analyst",
+    "description": "Collects, cleans, queries, and visualizes structured business and product data to support data-driven decisions and reporting.",
+    "recommended_branches": ["Data Science", "Information Technology", "Computer Science", "Mathematics", "Statistics", "Business Analytics"],
+    "required_skills": [
+      { "name": "SQL", "weight": 5, "category": "programming_language" },
+      { "name": "Excel", "weight": 4, "category": "framework_tool" },
+      { "name": "Python", "weight": 4, "category": "programming_language" },
+      { "name": "Data Visualization", "weight": 5, "category": "technical_skill" },
+      { "name": "Data Cleaning", "weight": 4, "category": "technical_skill" },
+      { "name": "Statistics", "weight": 4, "category": "technical_skill" },
+      { "name": "Pandas", "weight": 4, "category": "framework_tool" },
+      { "name": "Power BI", "weight": 3, "category": "framework_tool" },
+      { "name": "Tableau", "weight": 3, "category": "framework_tool" }
+    ],
+    "preferred_skills": [
+      { "name": "NumPy", "weight": 2, "category": "framework_tool" },
+      { "name": "A/B Testing", "weight": 2, "category": "technical_skill" },
+      { "name": "PostgreSQL", "weight": 2, "category": "framework_tool" },
+      { "name": "Git", "weight": 1, "category": "framework_tool" }
+    ],
+    "tools_and_frameworks": ["SQL", "Excel", "Power BI", "Tableau", "Pandas", "Matplotlib", "PostgreSQL"]
+  },
+  {
+    "slug": "ai-engineer",
+    "title": "AI Engineer",
+    "description": "Architects intelligent systems powered by large language models, retrieval-augmented generation, NLP, and agentic workflows.",
+    "recommended_branches": ["Artificial Intelligence", "AI & ML", "Computer Science", "CSE", "Data Science"],
+    "required_skills": [
+      { "name": "Python", "weight": 5, "category": "programming_language" },
+      { "name": "Generative AI", "weight": 5, "category": "technical_skill" },
+      { "name": "Large Language Models", "weight": 5, "category": "technical_skill" },
+      { "name": "Natural Language Processing", "weight": 4, "category": "technical_skill" },
+      { "name": "Deep Learning", "weight": 4, "category": "technical_skill" },
+      { "name": "PyTorch", "weight": 4, "category": "framework_tool" },
+      { "name": "Prompt Engineering", "weight": 3, "category": "technical_skill" },
+      { "name": "RAG", "weight": 4, "category": "technical_skill" },
+      { "name": "REST APIs", "weight": 3, "category": "technical_skill" },
+      { "name": "Vector Databases", "weight": 3, "category": "technical_skill" }
+    ],
+    "preferred_skills": [
+      { "name": "FastAPI", "weight": 2, "category": "framework_tool" },
+      { "name": "LangChain", "weight": 2, "category": "framework_tool" },
+      { "name": "Docker", "weight": 2, "category": "framework_tool" },
+      { "name": "Git", "weight": 2, "category": "framework_tool" },
+      { "name": "Hugging Face", "weight": 2, "category": "framework_tool" }
+    ],
+    "tools_and_frameworks": ["PyTorch", "Hugging Face", "FastAPI", "LangChain", "Docker", "Git", "FAISS"]
+  },
+  {
+    "slug": "python-developer",
+    "title": "Python Developer",
+    "description": "Builds backend web applications, RESTful services, automation pipelines, and data-processing tools using the Python ecosystem.",
+    "recommended_branches": ["Computer Science", "CSE", "Information Technology", "IT", "ECE"],
+    "required_skills": [
+      { "name": "Python", "weight": 5, "category": "programming_language" },
+      { "name": "Flask", "weight": 4, "category": "framework_tool" },
+      { "name": "Django", "weight": 4, "category": "framework_tool" },
+      { "name": "FastAPI", "weight": 4, "category": "framework_tool" },
+      { "name": "SQL", "weight": 4, "category": "programming_language" },
+      { "name": "REST APIs", "weight": 5, "category": "technical_skill" },
+      { "name": "Object-Oriented Programming", "weight": 4, "category": "technical_skill" },
+      { "name": "Git", "weight": 4, "category": "framework_tool" },
+      { "name": "Unit Testing", "weight": 3, "category": "technical_skill" }
+    ],
+    "preferred_skills": [
+      { "name": "PostgreSQL", "weight": 2, "category": "framework_tool" },
+      { "name": "Docker", "weight": 2, "category": "framework_tool" },
+      { "name": "Redis", "weight": 2, "category": "framework_tool" },
+      { "name": "Linux", "weight": 2, "category": "technical_skill" },
+      { "name": "Pytest", "weight": 2, "category": "framework_tool" }
+    ],
+    "tools_and_frameworks": ["Flask", "Django", "FastAPI", "PostgreSQL", "Pytest", "Docker", "Git"]
+  },
+  {
+    "slug": "web-developer",
+    "title": "Web Developer",
+    "description": "Creates responsive, accessible, full-stack web applications covering modern frontend frameworks, backend APIs, and relational databases.",
+    "recommended_branches": ["Computer Science", "CSE", "Information Technology", "IT", "Software Engineering"],
+    "required_skills": [
+      { "name": "HTML", "weight": 5, "category": "programming_language" },
+      { "name": "CSS", "weight": 5, "category": "programming_language" },
+      { "name": "JavaScript", "weight": 5, "category": "programming_language" },
+      { "name": "React", "weight": 5, "category": "framework_tool" },
+      { "name": "Node.js", "weight": 4, "category": "framework_tool" },
+      { "name": "REST APIs", "weight": 4, "category": "technical_skill" },
+      { "name": "SQL", "weight": 3, "category": "programming_language" },
+      { "name": "Git", "weight": 4, "category": "framework_tool" },
+      { "name": "Tailwind CSS", "weight": 3, "category": "framework_tool" }
+    ],
+    "preferred_skills": [
+      { "name": "TypeScript", "weight": 3, "category": "programming_language" },
+      { "name": "Next.js", "weight": 2, "category": "framework_tool" },
+      { "name": "MongoDB", "weight": 2, "category": "framework_tool" },
+      { "name": "Express.js", "weight": 2, "category": "framework_tool" },
+      { "name": "Docker", "weight": 1, "category": "framework_tool" }
+    ],
+    "tools_and_frameworks": ["React", "Node.js", "Tailwind CSS", "TypeScript", "PostgreSQL", "Git", "Vite"]
+  },
+  {
+    "slug": "cybersecurity-analyst",
+    "title": "Cybersecurity Analyst",
+    "description": "Monitors, assesses, and protects networks, systems, and applications against security threats, vulnerabilities, and incidents.",
+    "recommended_branches": ["Cybersecurity", "Computer Science", "CSE", "Information Technology", "IT", "Network Engineering"],
+    "required_skills": [
+      { "name": "Network Security", "weight": 5, "category": "technical_skill" },
+      { "name": "Linux", "weight": 5, "category": "technical_skill" },
+      { "name": "Vulnerability Assessment", "weight": 4, "category": "technical_skill" },
+      { "name": "Python", "weight": 4, "category": "programming_language" },
+      { "name": "TCP/IP", "weight": 4, "category": "technical_skill" },
+      { "name": "SIEM", "weight": 4, "category": "technical_skill" },
+      { "name": "Cryptography", "weight": 4, "category": "technical_skill" },
+      { "name": "Incident Response", "weight": 4, "category": "technical_skill" },
+      { "name": "OWASP Top 10", "weight": 3, "category": "technical_skill" }
+    ],
+    "preferred_skills": [
+      { "name": "Wireshark", "weight": 2, "category": "framework_tool" },
+      { "name": "Nmap", "weight": 2, "category": "framework_tool" },
+      { "name": "Bash", "weight": 2, "category": "programming_language" },
+      { "name": "Cloud Security", "weight": 2, "category": "technical_skill" },
+      { "name": "Penetration Testing", "weight": 2, "category": "technical_skill" }
+    ],
+    "tools_and_frameworks": ["Wireshark", "Nmap", "Burp Suite", "Splunk", "Linux", "Metasploit"]
+  },
+  {
+    "slug": "cloud-engineer",
+    "title": "Cloud Engineer",
+    "description": "Designs, provisions, automates, and operates resilient cloud infrastructure, containers, CI/CD pipelines, and observability stacks.",
+    "recommended_branches": ["Computer Science", "CSE", "Information Technology", "IT", "Cloud Computing", "ECE"],
+    "required_skills": [
+      { "name": "AWS", "weight": 5, "category": "framework_tool" },
+      { "name": "Linux", "weight": 5, "category": "technical_skill" },
+      { "name": "Docker", "weight": 5, "category": "framework_tool" },
+      { "name": "Kubernetes", "weight": 4, "category": "framework_tool" },
+      { "name": "Terraform", "weight": 4, "category": "framework_tool" },
+      { "name": "CI/CD", "weight": 4, "category": "framework_tool" },
+      { "name": "Networking", "weight": 4, "category": "technical_skill" },
+      { "name": "Python", "weight": 3, "category": "programming_language" },
+      { "name": "Git", "weight": 3, "category": "framework_tool" }
+    ],
+    "preferred_skills": [
+      { "name": "Azure", "weight": 2, "category": "framework_tool" },
+      { "name": "GCP", "weight": 2, "category": "framework_tool" },
+      { "name": "Bash", "weight": 2, "category": "programming_language" },
+      { "name": "Prometheus", "weight": 2, "category": "framework_tool" },
+      { "name": "Ansible", "weight": 2, "category": "framework_tool" }
+    ],
+    "tools_and_frameworks": ["AWS", "Docker", "Kubernetes", "Terraform", "GitHub Actions", "Linux", "Prometheus"]
+  },
+  {
+    "slug": "computer-vision-engineer",
+    "title": "Computer Vision Engineer",
+    "description": "Develops image and video understanding algorithms for object detection, segmentation, tracking, and visual inspection systems.",
+    "recommended_branches": ["Artificial Intelligence", "AI & ML", "Computer Science", "CSE", "ECE", "Robotics"],
+    "required_skills": [
+      { "name": "Python", "weight": 5, "category": "programming_language" },
+      { "name": "Computer Vision", "weight": 5, "category": "technical_skill" },
+      { "name": "OpenCV", "weight": 5, "category": "framework_tool" },
+      { "name": "Deep Learning", "weight": 5, "category": "technical_skill" },
+      { "name": "PyTorch", "weight": 4, "category": "framework_tool" },
+      { "name": "Image Processing", "weight": 4, "category": "technical_skill" },
+      { "name": "Object Detection", "weight": 4, "category": "technical_skill" },
+      { "name": "NumPy", "weight": 4, "category": "framework_tool" },
+      { "name": "C++", "weight": 3, "category": "programming_language" }
+    ],
+    "preferred_skills": [
+      { "name": "TensorFlow", "weight": 2, "category": "framework_tool" },
+      { "name": "YOLO", "weight": 2, "category": "framework_tool" },
+      { "name": "CUDA", "weight": 2, "category": "technical_skill" },
+      { "name": "Docker", "weight": 2, "category": "framework_tool" },
+      { "name": "Git", "weight": 2, "category": "framework_tool" }
+    ],
+    "tools_and_frameworks": ["OpenCV", "PyTorch", "YOLO", "NumPy", "TensorFlow", "ONNX", "Docker"]
+  }
+]
